@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.tdb
+*.tdb.*
+*.tmp
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+tinydb
+.vscode/
+.idea/
